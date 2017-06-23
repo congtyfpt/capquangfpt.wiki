@@ -15,6 +15,7 @@ Hầu hết hiện nay các doanh nghiệp, công ty khi có nhu cầu lắp cá
 Hiện tại trong hệ thống các **[gói cước cáp quang Fpt](http://congtyfpt.info/cap-quang-fpt/)** dành riêng cho công ty, doanh nghiệp gói cước thấp nhất đó là 45Mbps & cao nhất là 80Mbps.
 
 Đặc biệt Fpt vừa cung cấp gói cước tốc độ 1Gbps vô cùng ấn tượng & chỉ riêng Fpt mới cung cấp được tại Việt Nam cho đến thời điểm hiện tại.
+Xem thêm: [https://www.linkedin.com/pulse/lap-dat-cap-quang-fpt-gia-re-nhat-c%C3%B4ng-ty-fpt](https://www.linkedin.com/pulse/lap-dat-cap-quang-fpt-gia-re-nhat-c%C3%B4ng-ty-fpt)
 
 Với tốc độ như vậy, hạ tầng như vậy hoàn toàn có thể đáp ứng tối thiểu là 30 user truy cập cùng lúc.
 
